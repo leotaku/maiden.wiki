@@ -12,4 +12,3 @@ Options:
   -n, --no-color      Whether to disable colors in output
   -l, --log           Default logging level
   -h, --help          Help for maiden
-  -v, --version       Version for maiden

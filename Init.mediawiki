@@ -1,0 +1,9 @@
+Initialize credentials and secrets
+Usage:
+  init [flags..]
+
+Options:
+  -h, --help          Help for init
+  -l, --log           Default logging level
+  -n, --no-color      Whether to disable colors in output
+  -v, --version       Version for init

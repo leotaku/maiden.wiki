@@ -1,0 +1,12 @@
+Sync tasks exactly once
+Usage:
+  sync [flags..]
+
+Options:
+  -c, --calendar      Calendar ID to connect to
+  -f, --file          Local diary file to use
+  -d, --date-style    Date style used in diary
+  -n, --no-color      Whether to disable colors in output
+  -l, --log           Default logging level
+  -h, --help          Help for sync
+  -v, --version       Version for sync
