@@ -1,0 +1,15 @@
+The Maiden task synchronization system
+Usage:
+  maiden [flags..] <subcommand>
+
+Subcommands:
+  help                Help about any command
+  init                Initialize credentials and secrets
+  serve               Start task synchronization daemon
+  sync                Sync tasks exactly once
+
+Options:
+  -n, --no-color      Whether to disable colors in output
+  -l, --log           Default logging level
+  -h, --help          Help for maiden
+  -v, --version       Version for maiden
