@@ -3,6 +3,7 @@ Usage:
   maiden [flags..] <subcommand>
 
 Subcommands:
+  completion          Generate the autocompletion script for the specified shell
   help                Help about any command
   init                Initialize credentials and secrets
   serve               Start task synchronization daemon
